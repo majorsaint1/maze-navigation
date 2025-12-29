@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Navigation Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Maze Navigation Game</h1>
+            <p class="instructions">Use arrow keys or WASD to escape the maze.</p>
+            <div class="scoreboard-wrapper">
+                <img src="symbiotic.png" alt="Symbiotic Logo" class="logo">
+                <div id="scoreboard" class="scoreboard">Moves: 0</div>
+            </div>
+        </header>
+        
+        <main>
+            <div class="game-wrapper">
+                <canvas id="game-canvas"></canvas>
+                
+                <div id="win-message" class="win-message">
+                    <h2>You Win!</h2>
+                    <p id="final-moves" class="final-moves"></p>
+                </div>
+            </div>
+            
+            <button id="restart-btn" class="restart-btn">Restart</button>
+        </main>
+    </div>
+    
+    <script src="maze.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
+
